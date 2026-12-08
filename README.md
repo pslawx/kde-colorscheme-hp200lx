@@ -17,6 +17,7 @@ Designed to match the [HP 200LX System Manager SDDM Theme](https://github.com/ps
 ```bash
 mkdir -p ~/.local/share/color-schemes/
 cp "HP 200LX LCD.colors" ~/.local/share/color-schemes/
+```
 
 ## Related Projects
 [HP 200LX System Manager - SDDM Login Theme](https://github.com/pslawx/sddm-hp200lx)
